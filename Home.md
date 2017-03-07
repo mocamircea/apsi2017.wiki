@@ -9,7 +9,7 @@
 ---
 06.03 sectiunea introducere
 
-3. Nume Prenume
+3. Paragina Alexandra Sofia
 ---
-Data Contribuţie
+06.03 sectiunea introducere
 
