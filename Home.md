@@ -12,3 +12,7 @@
 3. Paragina Alexandra Sofia
 ---
 06.03 sectiunea introducere
+
+4. Duma Zina-Sabrina
+---
+06.03 / secțiunea Introducere
