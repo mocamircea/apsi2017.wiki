@@ -7,9 +7,9 @@
 
 2. Stancu Anca
 ---
-06.03 sectiunea introducere
-13.03 Identificarea si descrierea problemei
+06.03 sectiunea introducere13.03 Identificarea si descrierea problemei
 
+---
 3. Paragina Alexandra-Sofia
 ---
 06.03 sectiunea introducere
