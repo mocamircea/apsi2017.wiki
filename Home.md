@@ -34,3 +34,7 @@
 8. Sindrilaru Diana-Florina
 ---
 13.03 Sectiunea Introducere
+
+9. Moldovan Loredana-Bianca
+---
+13.03 Sectiunea Introducere
