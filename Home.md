@@ -30,3 +30,7 @@
 7. Dancu Maria-Alisa
 ---
 13.03 Sectiunea Introducere
+
+8. Sindrilaru Diana-Florina
+---
+13.03 Sectiunea Introducere
