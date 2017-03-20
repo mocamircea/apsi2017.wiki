@@ -39,7 +39,6 @@
 ---
 13.03 Sectiunea Introducere
 ---
-20.03 Sectiunea Introducere
----
 10. Chetan Amalia- Ioana
-
+---
+20.03 Sectiunea Introducere
