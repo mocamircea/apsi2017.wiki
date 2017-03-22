@@ -28,8 +28,8 @@
 06.03 Sectiunea introducere
 
 7. Dancu Maria-Alisa
-
-06.03 Sectiunea introducere si Diagrama Pareto
+---
+13.03 Sectiunea introducere si Diagrama Pareto
 
 8. Ulici Diana-Laura
 ---
