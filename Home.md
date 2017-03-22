@@ -28,18 +28,22 @@
 06.03 Sectiunea introducere
 
 7. Dancu Maria-Alisa
+
+06.03 Sectiunea introducere si Diagrama Pareto
+
+8. Ulici Diana-Laura
 ---
 13.03 Sectiunea Introducere
 
-8. Sindrilaru Diana-Florina
+9. Sindrilaru Diana-Florina
 ---
 13.03 Sectiunea Introducere
 
-9. Moldovan Loredana-Bianca
+10. Moldovan Loredana-Bianca
 ---
 13.03 Sectiunea Introducere
 
 ---
-10. Chetan Amalia- Ioana
+11. Chetan Amalia- Ioana
 20.03 Sectiunea Introducere
 ---
