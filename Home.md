@@ -6,16 +6,16 @@
 
 ---
 
-2. Stancu Anca
+# 2. Stancu Anca
 
 06.03 sectiunea introducere13.03 Identificarea si descrierea problemei
 
 ---
-3. Paragina Alexandra-Sofia
+# 3. Paragina Alexandra-Sofia
 ---
 06.03 sectiunea introducere
 
-4. Duma Zina-Sabrina
+# 4. Duma Zina-Sabrina
 ---
 06.03 / secțiunea Introducere
 
@@ -24,27 +24,27 @@
 06.03 Sectiunea Introducere
 13.03 Identificarea si descrierea problemei
 
-6. Sarkozi Henrietta
+# 6. Sarkozi Henrietta
 ---
 06.03 Sectiunea introducere
 
-7. Dancu Maria-Alisa
+# 7. Dancu Maria-Alisa
 ---
 13.03 Sectiunea introducere si Diagrama Pareto
 
-8. Ulici Diana-Laura
+# 8. Ulici Diana-Laura
 ---
 13.03 Sectiunea Introducere
 
-9. Sindrilaru Diana-Florina
+# 9. Sindrilaru Diana-Florina
 ---
 13.03 Sectiunea Introducere
 
-10. Moldovan Loredana-Bianca
+# 10. Moldovan Loredana-Bianca
 ---
 13.03 Sectiunea Introducere
 
 ---
-11. Chetan Amalia- Ioana
+# 11. Chetan Amalia- Ioana
 20.03 Sectiunea Introducere
 ---
