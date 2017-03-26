@@ -79,3 +79,9 @@
 20.03 Identificarea si descrierea problemei
 
 ---
+
+# 14. Barna Flavia
+
+20.03 Secțiunea de introducere
+
+---
