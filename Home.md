@@ -66,3 +66,10 @@
 20.03 Sectiunea Introducere
 
 ---
+
+# 12. Pich Evelin Astrid 
+
+06.03 Sectiunea introducere
+13.03 Identificarea si descrierea problemei
+
+---
