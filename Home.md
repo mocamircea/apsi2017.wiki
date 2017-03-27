@@ -102,3 +102,6 @@
 
 # 16. Sarmasag Andreea
 27.03 Sectiunea introducere
+
+# 17. Rodinciuc Emilia-Mariana
+06.03 Sectiunea introducere
