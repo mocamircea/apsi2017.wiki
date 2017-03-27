@@ -86,14 +86,8 @@
 
 ---
 
-# 15. Ciceu Camelia- Voichita
+#15. Gorgos Andreea
 
-20.03 Introducerea
-
----
-
-# 16. Socaci Lavinia
-
-20.03 Introducerea
+20.03 Sectiunea de introducere
 
 ---
