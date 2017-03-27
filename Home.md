@@ -94,8 +94,8 @@
 ---
 # 15. Neghiu Anca
 
-13.03 Secțiunea de introducere
-+Identificarea problemei
+06.03 Secțiunea de introducere
+13.03 Identificarea problemei
 
 ---
 
