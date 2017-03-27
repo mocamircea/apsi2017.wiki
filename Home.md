@@ -90,4 +90,12 @@
 
 20.03 Sectiunea de introducere
 
+
 ---
+# 15. Neghiu Anca
+
+13.03 Secțiunea de introducere
++Identificarea problemei
+
+---
+
