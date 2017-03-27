@@ -59,6 +59,7 @@
 # 10. Moldovan Loredana-Bianca
 
 13.03 Sectiunea Introducere
+20.03 Identificarea și descrierea problemei, Diagrama Fishbone
 
 ---
 # 11. Chetan Amalia- Ioana
