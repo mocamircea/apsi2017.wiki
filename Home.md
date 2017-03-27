@@ -83,6 +83,7 @@
 # 14. Barna Flavia
 
 20.03 Secțiunea de introducere
+27.03 Identificarea și descrierea problemei, Descompunerea obiectivelor
 
 ---
 
