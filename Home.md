@@ -88,7 +88,7 @@
 
 ---
 
-#15. Gorgos Andreea
+# 15. Gorgos Andreea
 
 20.03 Sectiunea de introducere
 
