@@ -118,3 +118,6 @@
 
 #  20. Grigorescu Marcel Cristian
 13.03 Sectiunea Introducere 20.03 Identificarea și descrierea problemei, Diagrama Fishbone si Diagrama Pareto
+
+# 21.Capusan Tania Anda
+06.03 Sectiunea Introducere
