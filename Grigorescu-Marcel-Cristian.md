@@ -1,1 +1,0 @@
-13.03 Sectiunea Introducere 20.03 Identificarea și descrierea problemei, Diagrama Fishbone si Diagrama Pareto
