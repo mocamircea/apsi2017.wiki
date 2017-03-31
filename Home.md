@@ -132,6 +132,6 @@
 06.03 Sectiunea introducere
 27.03 Identificarea și descrierea problemei, Diagrama Fishbone
 
-25. Jurec Bianca Raluca
+# 25. Jurec Bianca Raluca
 06.03 Sectiunea introducere
 27.03 Identificarea și descrierea problemei, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
