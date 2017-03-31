@@ -127,3 +127,7 @@
 
 # 23. Chirila Stefania
 20.03 Sectiunea introducere
+
+# 24. Puscas Cristina Lorena
+06.03 Sectiunea introducere
+27.03 Identificarea și descrierea problemei, Diagrama Fishbone
