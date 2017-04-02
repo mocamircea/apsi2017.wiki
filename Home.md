@@ -143,3 +143,6 @@
 # 27. Sandor Ana-Emanuela
 06.03 Sectiunea introducere
 27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto 
+
+#28 Chiscu Ilinca-Ioana
+20.03 Introducere
