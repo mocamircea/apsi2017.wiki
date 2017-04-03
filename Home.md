@@ -152,3 +152,7 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 
 # 30. Baciu Ariana
 06.03 Secțiunea introducere 
+
+# 31. Handaric Andreea
+06.03 Sectiunea introducere
+27.03 Descrierea problemei, Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
