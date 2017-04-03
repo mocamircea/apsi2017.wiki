@@ -146,3 +146,6 @@
 
 # 28 Chiscu Ilinca-Ioana
 20.03 Sectiunea introducere
+
+# 29 Coman Gheorghe
+13.03 Sectiunea introducere
