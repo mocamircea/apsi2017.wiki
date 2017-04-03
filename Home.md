@@ -46,7 +46,7 @@
 
 # 8. Ulici Diana-Laura
 
-13.03 Sectiunea Introducere
+13.03 Sectiunea Introducere si Diagrama Pareto
 
 ---
 
