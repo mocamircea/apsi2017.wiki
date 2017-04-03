@@ -149,3 +149,6 @@
 
 # 29 Coman Gheorghe
 13.03 Sectiunea introducere
+
+# 30. Baciu Ariana
+06.03 Secțiunea introducere 
