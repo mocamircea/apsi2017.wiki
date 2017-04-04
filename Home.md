@@ -60,7 +60,7 @@
 # 10. Moldovan Loredana-Bianca
 
 13.03 Sectiunea Introducere
-20.03 Identificarea și descrierea problemei, Diagrama Fishbone
+20.03 Identificarea și descrierea problemei, Diagrama Fishbone 03.04 Modelul use-case
 
 ---
 # 11. Chetan Amalia- Ioana
