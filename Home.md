@@ -35,6 +35,7 @@
 # 6. Sarkozi Henrietta
 
 06.03 Sectiunea introducere
+03.04 Modelul Use-Case
 
 ---
 
@@ -79,6 +80,7 @@
 # 13. Treancă Rodica
 
 20.03 Identificarea si descrierea problemei
+03.04 Modelul Use-Case
 
 ---
 
