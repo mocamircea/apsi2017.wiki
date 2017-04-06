@@ -167,5 +167,6 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 # 33. Gui Samuel
 08.03 Sectiunea introducere, Identificarea și Descrierea Problemei, Motivație, Diagrama Fishbone 
 04.04 Diagrama Pareto, Arborele obiectivelor
+07.04 Surse de cerințe
 
 
