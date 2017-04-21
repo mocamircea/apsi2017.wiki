@@ -169,4 +169,5 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 04.04 Diagrama Pareto, Arborele obiectivelor;
 07.04 Surse de cerințe, Elicitația cerințelor;
 
-
+# 34. Sipos Iosua
+27.03 Sectiunea introducere
