@@ -183,3 +183,8 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 # 35. Costea Maria-Ioana
 03.04 Sectiunea introducere, Identificarea și descrierea problemei
 10.04 Use-case
+
+# 36. Buzilă Raul Eugen
+06.03 Sectiunea introducere
+20.03 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
+24.04 Surse de cerinte, Elicitatia cerintelor(USE-CASE, Diagrame de utilizare)
