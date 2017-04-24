@@ -111,7 +111,8 @@
 
 # 17. Rodinciuc Emilia-Mariana
 06.03 Sectiunea introducere
-
+13.03 Identificarea si descrierea problemei
+10.04 Modelul Use-Case
 ---
 
 # 18. Albu Diana
