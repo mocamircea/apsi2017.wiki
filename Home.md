@@ -179,7 +179,7 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 
 # 34. Sipos Iosua
 27.03 Sectiunea introducere, Identificarea si descrierea problemei;
-24.04 Diagrama FishBone, diagrama Obiectivelor si diagrama Pareto;
+24.04 Diagrama FishBone, diagrama obiectivelor si diagrama Pareto;
 
 # 35. Costea Maria-Ioana
 03.04 Sectiunea introducere, Identificarea și descrierea problemei
