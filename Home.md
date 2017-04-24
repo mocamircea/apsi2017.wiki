@@ -56,6 +56,7 @@
 
 13.03 Sectiunea Introducere
 03.04 Modelul use-case
+24.04 Scenarii de utilizare
 
 ---
 
