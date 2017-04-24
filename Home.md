@@ -172,3 +172,7 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 
 # 34. Sipos Iosua
 27.03 Sectiunea introducere, Identificarea si descrierea problemei
+
+# 35. Costea Maria-Ioana
+03.04 Sectiunea introducere, Identificarea și descrierea problemei
+10.04 Use-case
