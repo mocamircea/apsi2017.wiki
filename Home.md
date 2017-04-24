@@ -89,6 +89,7 @@
 
 20.03 S1 Secțiunea de introducere
 27.03 S3 Identificarea și descrierea problemei, Descompunerea obiectivelor
+10.04 S5 Modelul Use-Case
 
 ---
 
