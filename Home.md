@@ -107,7 +107,8 @@
 ---
 
 # 16. Sarmasag Andreea
-27.03 Sectiunea introducere
+27.03 Sectiunea Introducere.
+24.04 Identificarea şi descrierea problemei. Diagrama Fishbone, Diagrama Pareto si Diagrama Obiectivelor.
 
 # 17. Rodinciuc Emilia-Mariana
 
