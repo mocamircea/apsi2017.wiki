@@ -189,3 +189,8 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 06.03 Sectiunea introducere
 20.03 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
 24.04 Surse de cerinte, Elicitatia cerintelor(USE-CASE, Diagrame de utilizare)
+
+#37. Chetan Amalia
+24.04 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor 
+24.04 Surse de cerinte, Elicitatia cerintelor(USE-CASE, Diagrame de utilizare)
+
