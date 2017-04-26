@@ -1,4 +1,4 @@
-**Contribuţii - activităţi practice**
+******Contribuţii - activităţi practice**
 
 # 1. Suciu  Raluca
 06.03 sectiunea Introducere
@@ -31,7 +31,6 @@
 06.03 Sectiunea Introducere
 13.03 Identificarea si descrierea problemei
 25.04 Diagrama Pareto & Diagrama Fishbone
----
 
 # 6. Sarkozi Henrietta
 
