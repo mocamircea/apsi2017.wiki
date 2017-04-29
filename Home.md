@@ -199,6 +199,6 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 10.04 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
 
 # 39. Florican Alexandru-Nicolae
-Sectiunea introducere
-Diagrama Fishbone, Diagrama Pareto
-Modelul USE-CASE
+20.03 Sectiunea introducere
+27.03 Diagrama Fishbone, Diagrama Pareto
+10.04 Modelul USE-CASE
