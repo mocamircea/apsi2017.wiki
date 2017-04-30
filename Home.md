@@ -73,8 +73,9 @@
 
 # 12. Pich Evelin Astrid 
 
-06.03 Sectiunea introducere
-13.03 Identificarea si descrierea problemei
+06.03 S2Sectiunea introducere
+13.03 S3 Identificarea și descrierea problemei, Descompunerea obiectivelor(Diagrama Fishbone, diagrama Pareto,diagrama obiectivelor)
+10.04 S5 Modelul Use-Case
 
 ---
 
