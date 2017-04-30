@@ -203,3 +203,8 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 20.03 Sectiunea introducere
 27.03 Diagrama Fishbone, Diagrama Pareto
 10.04 Modelul USE-CASE
+
+# 40. Mărcuș Sergiu-Ioan
+13.03 Sectiunea introducere
+10.04 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
+24.04 Modelul USE-CASE
