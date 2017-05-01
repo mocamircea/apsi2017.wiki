@@ -209,5 +209,5 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 10.04 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
 24.04 Modelul USE-CASE
 
-41. Niga Viorel Alexandru
+# 41. Niga Viorel Alexandru
 24.04 Modelul USE-CASE
