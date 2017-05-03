@@ -212,5 +212,5 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 # 41. Niga Viorel Alexandru
 24.04 Modelul USE-CASE
 
-# 42. Pop Adrian
+# 42. Pop Adrian IE 3
 03.05 Test
