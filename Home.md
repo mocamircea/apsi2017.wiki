@@ -213,4 +213,8 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 24.04 Modelul USE-CASE
 
 # 42. Pop Adrian IE 3
-03.05 Test
+07.05 Sectiunea Introducere
+07.05 Diagrama Fishbone, Diagrama Pareto
+07.05 Modelul Use-case
+07.05 Metodologia Fatetelor
+
