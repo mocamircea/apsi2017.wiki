@@ -228,3 +228,9 @@ S5: 24.04  Modelul Use-Case
 # 43. Desmirean Rares-Catalin
 08.05 S2: Sectiunea Introducere
 08.05 S3: Identificarea și descrierea problemei, Motivație, Diagrama Fishbone, Diagrama Pareto
+
+# 44. Pop Ariana-Claudia
+06.03 S2 Sectiunea Introducere
+20.03 S3 Indentificarea şi descrierea problemei.
+24.04 S5 Use Case si alte diagrame
+
