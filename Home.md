@@ -172,9 +172,9 @@ S5: 24.04  Modelul Use-Case
 27.03 Descrierea problemei, Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
 
 # 32. Podina Maria-Mihaela
-27.03 Sectiunea introducere
-03.04 Identificarea și descrierea problemei, Diagrama Fishbone
-
+27.03 S2: Sectiunea introducere
+03.04 S3: Identificarea și descrierea problemei, Motivație, Diagrama Fishbone, Diagrama Pareto, Diagrama Obiectivelor
+24.04 S5: Metode de elicitație, Modelul Use-Case
 # 33. Gui Samuel
 08.03 Sectiunea introducere, Identificarea și Descrierea Problemei, Motivație, Diagrama Fishbone ;
 04.04 Diagrama Pareto, Arborele obiectivelor;
@@ -219,4 +219,3 @@ S5: 24.04  Modelul Use-Case
 07.05 Diagrama Fishbone, Diagrama Pareto
 07.05 Modelul Use-case
 07.05 Metodologia Fatetelor
-
