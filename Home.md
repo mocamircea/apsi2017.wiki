@@ -117,9 +117,10 @@
 13.03 Identificarea si descrierea problemei
 10.04 Modelul Use-Case
 
-# 18. Albu Diana
-
-10.03 Sectiunea introducere
+# 18. Albu Diana-Andreea
+06.03 S2: Sectiunea introducere
+03.04 S3: Identificarea si descrierea problemei, diagrama Fishbone, diagrama Pareto, diagrama obiectivelor
+24.04 S5: Modelul Use-Case
 
 #  19. Fechete Alexandra-Diana
 13.03 S2 Sectiunea introducere
