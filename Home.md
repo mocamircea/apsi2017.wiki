@@ -147,9 +147,9 @@
 24.04 Modelul Use-Case
 
 # 26. Grigoriu Andreea
-06.03 Sectiunea introducere
-27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
-24.04 Modelul Use-Case
+06.03 S2 Sectiunea introducere
+27.03 S3 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
+24.04 S5 Modelul Use-Case
 
 # 27. Sandor Ana-Emanuela
 S2:      06.03 Sectiunea introducere
