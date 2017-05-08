@@ -154,6 +154,7 @@
 # 27. Sandor Ana-Emanuela
 S2:      06.03 Sectiunea introducere
 S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto 
+s5:      Modelul Use-Case
 
 # 28 Chiscu Ilinca-Ioana
 20.03 Sectiunea introducere
