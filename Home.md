@@ -199,8 +199,8 @@ S5: 24.04  Modelul Use-Case
 24.04 Surse de cerinte, Elicitatia cerintelor(USE-CASE, Diagrame de utilizare)
 
 # 38. Ile Dan-Florian
-13.03 Sectiunea introducere
-10.04 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
+13.03 S2: Sectiunea introducere
+10.04 S3: Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
 
 # 39. Florican Alexandru-Nicolae
 20.03 Sectiunea introducere
