@@ -235,3 +235,6 @@ S5: 24.04  Modelul Use-Case
 20.03 S3 Indentificarea şi descrierea problemei.
 24.04 S5 Use Case si alte diagrame
 
+# 45. Ciceu Camelia-Voichita
+03.04 S3 Identificarea si descrierea problemei 
+08.05 S5 Metode de elicitatie a cerintelor; Modelul USE-CASE
