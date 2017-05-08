@@ -204,6 +204,7 @@ S5: 24.04  Modelul Use-Case
 13.03 S2: Sectiunea introducere
 10.04 S3: Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
 
+
 # 39. Florican Alexandru-Nicolae
 20.03 Sectiunea introducere
 27.03 Diagrama Fishbone, Diagrama Pareto
@@ -222,3 +223,9 @@ S5: 24.04  Modelul Use-Case
 07.05 Diagrama Fishbone, Diagrama Pareto
 07.05 Modelul Use-case
 07.05 Metodologia Fatetelor
+
+# 43. Desmirean Rares-Catalin
+08.05 Sectiunea Introducere
+08.05 Diagrama Fishbone, Diagrama Pareto
+08.05 Metodologia Fatetelor
+08.05 Modelul USE-CASE
