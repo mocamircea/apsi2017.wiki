@@ -122,8 +122,9 @@
 10.03 Sectiunea introducere
 
 #  19. Fechete Alexandra-Diana
-13.03 Sectiunea introducere
-24.04 Identificarea şi descrierea problemei. Diagrama Fishbone, Diagrama Obiectivelor şi Diagrama Pareto.
+13.03 S2 Sectiunea introducere
+24.04 S3 Identificarea şi descrierea problemei. Diagrama Fishbone, Diagrama Obiectivelor şi Diagrama Pareto
+08.05 S5 Modelul Use-Case
 
 #  20. Grigorescu Marcel Cristian
 13.03 Sectiunea Introducere 20.03 Identificarea și descrierea problemei, Diagrama Fishbone si Diagrama Pareto
