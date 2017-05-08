@@ -130,6 +130,7 @@
 
 # 21.Capusan Tania Anda
 06.03 Sectiunea Introducere
+03.04 S3 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
 
 # 22. Bilboreanu Andreea-Elena
 13.03 Sectiunea introducere
