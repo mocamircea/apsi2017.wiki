@@ -225,7 +225,5 @@ S5: 24.04  Modelul Use-Case
 07.05 Metodologia Fatetelor
 
 # 43. Desmirean Rares-Catalin
-08.05 Sectiunea Introducere
-08.05 Diagrama Fishbone, Diagrama Pareto
-08.05 Metodologia Fatetelor
-08.05 Modelul USE-CASE
+08.05 S2: Sectiunea Introducere
+08.05 S3: Identificarea și descrierea problemei, Motivație, Diagrama Fishbone, Diagrama Pareto
