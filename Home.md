@@ -157,8 +157,9 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 s5:      Modelul Use-Case
 
 # 28 Chiscu Ilinca-Ioana
-20.03 Sectiunea introducere
-24.04  Modelul Use-Case
+S2: 20.03 Sectiunea introducere
+S3: 27.03 Motivatie, Diagrama Fishbone, Diagrama Pareto
+S5: 24.04  Modelul Use-Case
 
 # 29 Coman Gheorghe
 13.03 Sectiunea introducere
