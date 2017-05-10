@@ -255,3 +255,6 @@ S5: 24.04  Modelul Use-Case
 
 # 48. Tuli Loredana Maria
 13.03 Sectiunea introducere; Identificarea si descrierea problemei: Diagrama Pareto
+
+# 49. Morar Elena Adina
+20.03 Sectiunea introducere; Identificarea si descrierea problemei: Diagrama Pareto
