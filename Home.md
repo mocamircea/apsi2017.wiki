@@ -251,3 +251,7 @@ S5: 24.04  Modelul Use-Case
 06.03 S2 Sectiunea introducere 
 20.03 S3 Identificarea si descrierea problemei: Metodologia fatetelor, Diagrama Pareto si Fishbone 
 08.05 S5 Metode de elicitatie a cerintelor: Modelul Use-case
+
+
+#48. Tuli Loredana Maria
+13.03 Sectiunea introducere; Identificarea si descrierea problemei: Diagrama Pareto
