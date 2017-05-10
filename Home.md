@@ -240,3 +240,8 @@ S5: 24.04  Modelul Use-Case
 20.03 Sectiunea introducere 
 03.04 S3 Identificarea si descrierea problemei 
 08.05 S5 Metode de elicitatie a cerintelor; Modelul USE-CASE
+
+# 46. Plăcintă Elena-Magda
+06.03 S2 Sectiunea introducere
+20.03 S3 Identificarea si descrierea problemei (Diagrama Pareto, Fishbone si cea a obiectivelor)
+08.05 S5 Metode de elicitatie a cerintelor. Modelul USE-CASE
