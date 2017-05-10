@@ -253,5 +253,5 @@ S5: 24.04  Modelul Use-Case
 08.05 S5 Metode de elicitatie a cerintelor: Modelul Use-case
 
 
-#48. Tuli Loredana Maria
+# 48. Tuli Loredana Maria
 13.03 Sectiunea introducere; Identificarea si descrierea problemei: Diagrama Pareto
