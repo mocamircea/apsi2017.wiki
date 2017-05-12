@@ -262,3 +262,7 @@ S5: 24.04  Modelul Use-Case
 
 # 49. Morar Elena Adina
 20.03 Sectiunea introducere; Identificarea si descrierea problemei: Diagrama Pareto
+
+#50. Chesches Bianca Ioana
+06.03 S2 Sectiunea introducere
+08.05 S3 Identificarea si descrierea problemei:Metodologia fatetelor,Diagrama Pareto si Fishbone
