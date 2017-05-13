@@ -140,7 +140,9 @@
 03.04 S3 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
 
 # 22. Bilboreanu Andreea-Elena
-13.03 Sectiunea introducere
+13.03 S2: Sectiunea introducere
+27.03 S3: Identificarea si descrierea problemei, diagrama Fishbone, diagrama Pareto, diagrama obiectivelor
+10.04 S5: Modelul Use-Case
 
 # 23. Chirila Stefania
 20.03 Sectiunea introducere
