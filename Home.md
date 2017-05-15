@@ -218,6 +218,7 @@ S5: 24.04  Modelul Use-Case
 # 38. Ile Dan-Florian
 13.03 S2: Sectiunea introducere
 10.04 S3: Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
+08.05 S5: Modelul Use-Case
 
 
 # 39. Florican Alexandru-Nicolae
