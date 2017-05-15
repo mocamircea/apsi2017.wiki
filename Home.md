@@ -147,7 +147,9 @@
 10.04 S5: Modelul Use-Case
 
 # 23. Chirila Stefania
-20.03 Sectiunea introducere
+06.03 S2:Sectiunea introducere 
+20.03 S3:Identificarea si descrierea problemei, diagrama Fish-bone, diagrama Pareto, diagrama obiectivelor
+24.04 S5: Modelul Use-Case
 
 # 24. Puscas Cristina Lorena
 06.03 Sectiunea introducere
