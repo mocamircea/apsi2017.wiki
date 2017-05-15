@@ -179,7 +179,8 @@ S5: 24.04  Modelul Use-Case
 13.03 Sectiunea introducere
 
 # 30. Baciu Ariana
-06.03 Secțiunea introducere 
+06.03 S2: Sectiunea introducere 
+03.04 S3: Identificarea si descrierea problemei, diagrama Fishbone, diagrama Pareto, diagrama obiectivelor
 
 # 31. Handaric Andreea
 06.03 S2: Sectiunea introducere
