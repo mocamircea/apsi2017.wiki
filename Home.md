@@ -273,3 +273,7 @@ S5: 24.04  Modelul Use-Case
 # 50. Chesches Bianca Ioana
 06.03 S2 Sectiunea introducere
 08.05 S3 Identificarea si descrierea problemei:Metodologia fatetelor,Diagrama Pareto si Fishbone
+
+#51. Pop Cristian
+15.03 S2 Sectiunea introducere
+03.04 S3 Identificarea si descrierea problemei:Metodologia fatetelor,Diagrama Pareto si Fishbone, Diagrama obiectivelor
