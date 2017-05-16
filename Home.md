@@ -188,6 +188,7 @@ S5: 24.04  Modelul Use-Case
 06.03 S2: Sectiunea introducere
 27.03 S3: Descrierea problemei, Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
 24.04 S5: Modelul use-case
+15.05 S9-S10: Documentarea cerintelor
 
 # 32. Podina Maria-Mihaela
 27.03 S2: Sectiunea introducere
