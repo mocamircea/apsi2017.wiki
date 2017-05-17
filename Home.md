@@ -283,3 +283,8 @@ S5: 24.04  Modelul Use-Case
 # 51. Pop Cristian
 15.03 S2 Sectiunea introducere
 03.04 S3 Identificarea si descrierea problemei:Metodologia fatetelor,Diagrama Pareto si Fishbone, Diagrama obiectivelor
+
+# 52. Andronic Monica
+06.03 S2 Sectiunea Introducere
+03.04 S3 Identificarea si descriere problemei: Metodologia fatetelor, Diagrama Pareto si Fishbone, Diagrama obiectivelor
+08.05 S5 Metode de elicitatie a cerintelor
