@@ -289,3 +289,6 @@ S5: 24.04  Modelul Use-Case
 06.03 S2 Sectiunea Introducere
 03.04 S3 Identificarea si descriere problemei: Metodologia fatetelor, Diagrama Pareto si Fishbone, Diagrama obiectivelor
 08.05 S5 Metode de elicitatie a cerintelor
+
+# 53. Pop Ariana-Claudia
+15.05 S9-S10 documentarea grafică a cerinţelor
