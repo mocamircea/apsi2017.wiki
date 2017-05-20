@@ -231,9 +231,10 @@ S5: 24.04  Modelul Use-Case
 10.04 Modelul USE-CASE
 
 # 40. Mărcuș Sergiu-Ioan
-06.03 Sectiunea introducere
-10.04 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
-10.04 Modelul USE-CASE
+06.03 S2 -Sectiunea introducere
+10.04 S3 -Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
+10.04 S5 -Modelul USE-CASE
+15.05 S9,S10 - Documentarea grafică a cerinţelor, documentarea textuală a cerinţelor
 
 # 41. Niga Viorel Alexandru
 24.04 Modelul USE-CASE
