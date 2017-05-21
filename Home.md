@@ -200,6 +200,7 @@ S5: 24.04  Modelul Use-Case
 08.03 S2 Sectiunea Introducere.
 20.03 S3 Identificarea şi descrierea problemei, Metodologia fatetelor, Diagrama Fishbone, Diagrama Pareto si Diagrama Obiectivelor.
 08.05 S5 Metode de elicitatie a cerintelor: Modelul Use-case.
+21.05 S9,S10 Model de dezvoltare, Proiectarea logica
 
 
 # 34. Sipos Iosua
