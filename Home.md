@@ -170,9 +170,10 @@
 15.05 S9-S10 Documentarea Cerintelor
 
 # 27. Sandor Ana-Emanuela
-S2:      06.03 Sectiunea introducere
-S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto 
-s5:      Modelul Use-Case
+06.03 S2 -Sectiunea introducere 
+10.04 S3 -Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
+10.04 S5 -Modelul USE-CASE 
+15.05 S9,S10 - Documentarea grafică a cerinţelor, documentarea textuală a cerinţelor
 
 # 28 Chiscu Ilinca-Ioana
 S2: 20.03 Sectiunea introducere
@@ -301,3 +302,4 @@ S5: 24.04  Modelul Use-Case
 S2:      06.03 Sectiunea introducere
 S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto 
 s5:      Modelul Use-Case
+S9,S10   Documentarea grafică a cerinţelor, documentarea textuală a cerinţelor
