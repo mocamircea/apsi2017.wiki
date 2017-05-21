@@ -293,3 +293,8 @@ S5: 24.04  Modelul Use-Case
 
 # 53. Pop Ariana-Claudia
 15.05 S9-S10 documentarea grafică a cerinţelor
+
+# 54. Rusu Anda-Teodora
+S2:      06.03 Sectiunea introducere
+S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto 
+s5:      Modelul Use-Case
