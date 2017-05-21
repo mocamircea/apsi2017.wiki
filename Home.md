@@ -146,6 +146,7 @@
 13.03 S2: Sectiunea introducere
 27.03 S3: Identificarea si descrierea problemei, diagrama Fishbone, diagrama Pareto, diagrama obiectivelor
 10.04 S5: Modelul Use-Case
+15.05 S9-S10 Documentarea ceritelor
 
 # 23. Chirila Stefania
 06.03 S2:Sectiunea introducere 
