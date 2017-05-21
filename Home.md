@@ -197,9 +197,10 @@ S5: 24.04  Modelul Use-Case
 08.05 S5: Metode de elicitație, Modelul Use-Case
 
 # 33. Gui Samuel
-08.03 Sectiunea introducere, Identificarea și Descrierea Problemei, Motivație, Diagrama Fishbone ;
-04.04 Diagrama Pareto, Arborele obiectivelor;
-07.04 Surse de cerințe, Elicitația cerințelor;
+08.03 S2 Sectiunea Introducere.
+20.03 S3 Identificarea şi descrierea problemei, Metodologia fatetelor, Diagrama Fishbone, Diagrama Pareto si Diagrama Obiectivelor.
+08.05 S5 Metode de elicitatie a cerintelor: Modelul Use-case.
+
 
 # 34. Sipos Iosua
 27.03 Sectiunea introducere, Identificarea si descrierea problemei;
