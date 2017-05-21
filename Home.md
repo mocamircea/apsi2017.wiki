@@ -214,6 +214,7 @@ S5: 24.04  Modelul Use-Case
 06.03 Sectiunea introducere
 20.03 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
 24.04 Surse de cerinte, Elicitatia cerintelor(USE-CASE, Diagrame de utilizare)
+15.05 S9,S10 - Model de dezvoltare,Proiectarea logica
 
 # 37. Chetan Amalia
 24.04 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor 
