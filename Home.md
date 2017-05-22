@@ -310,3 +310,9 @@ S9,S10   Documentarea grafică a cerinţelor, documentarea textuală a cerinţel
   20.03 S3:Identificarea si descrierea problemei, diagrama Fish-bone, diagrama 
          Pareto, diagrama obiectivelor 
   24.04 S5: Modelul Use-Case, 
+
+# 56.Socaci Lavinia-Marinela 
+S2: 20.03 Introducere
+S3: Motivatie, Diagrama Pareto , Diagrama Fish-bon 
+S5: Metode de elicitatie a cerintelor Use-case
+S9 ,S10 Documentarea grafica a cerintelor
