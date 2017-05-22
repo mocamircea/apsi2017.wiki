@@ -342,5 +342,5 @@ S5: Metode de elicitatie a cerintelor Use-case
 10.04 S3:Identificarea si descrierea problemei: Diagrama Pareto, Diagrama Fishbone.
 24.04 S5:Metode de elicitatie a cerintelor: Modelul Use-cases 
 
-# 61. Muresan Marina
+# 61. Muresan Marina-Maria
 22.05 Metode de extragere a cerintelor: diagrama Use-case
