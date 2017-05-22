@@ -50,7 +50,9 @@
 
 # 8. Ulici Diana-Laura
 
-13.03 Sectiunea Introducere si Diagrama Pareto 03.04 Modelul Use-Case
+13.03 Sectiunea Introducere si Diagrama Pareto 
+03.04 Diagrama Use-Case, Scenarii de utilizare
+22.05 Arhitectura sistemului
 
 ---
 
