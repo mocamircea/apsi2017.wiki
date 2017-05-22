@@ -325,3 +325,8 @@ S9 ,S10 Documentarea grafica a cerintelor
 20.03 S2:Sectiunea introducere 
 10.04 S3:Identificarea si descrierea problemei, diagrama Fish-bone, diagrama Pareto, diagrama obiectivelor 
 08.05 S5:Modelul Use-Case
+
+#58. Al Tajar Nazih
+13.03 S2:Sectiunea introducere
+03.04  S3:Identificarea si descriere problemei: Metodologia fatetelor, Diagrama Pareto si Fishbone, Diagrama obiectivelor
+24.04 S5:Metode de elicitatie a cerintelor: Modelul Use-case
