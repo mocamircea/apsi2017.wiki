@@ -335,3 +335,7 @@ S5: Metode de elicitatie a cerintelor Use-case
 # 59. Dialog Adrian
 24.03 Diagrama Fishbone
 22.05 Diagrama de flux de date
+
+# 60. Paul Emanuel Coman
+10.04 S3:Identificarea si descrierea problemei: Diagrama Pareto, Diagrama Fishbone.
+24.04 S5:Metode de elicitatie a cerintelor: Modelul Use-cases 
