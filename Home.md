@@ -40,6 +40,7 @@
 03.04 Modelul Use-Case
 24.04 Documentare cazuri de utilizare(Scenarii de utilizare)
 08.05 Documentarea grafica a cerintelor(DFD+Mock-up de UI)
+22.05 Arhitectura sistemului
 
 ---
 
@@ -93,6 +94,7 @@
 03.04 Modelul Use-Case
 24.04 Documentare cazuri de utilizare(Scenarii de utilizare)
 08.05 Documentarea grafica a cerintelor(DFD)
+22.05 Arhitectura sistemului
 
 ---
 
