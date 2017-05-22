@@ -303,3 +303,5 @@ S2:      06.03 Sectiunea introducere
 S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto 
 s5:      Modelul Use-Case
 S9,S10   Documentarea grafică a cerinţelor, documentarea textuală a cerinţelor
+# 55.   06.03 S2:Sectiunea introducere 20.03 S3:Identificarea si descrierea problemei, diagrama Fish-bone, diagrama 
+         Pareto, diagrama obiectivelor 24.04 S5: Modelul Use-Case, 
