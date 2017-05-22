@@ -316,3 +316,8 @@ S2: 20.03 Introducere
 S3: Motivatie, Diagrama Pareto , Diagrama Fish-bon 
 S5: Metode de elicitatie a cerintelor Use-case
 S9 ,S10 Documentarea grafica a cerintelor
+
+# 57. Ardelean Marius
+20.03 S2:Sectiunea introducere 
+10.04 S3:Identificarea si descrierea problemei, diagrama Fish-bone, diagrama Pareto, diagrama obiectivelor 
+08.05 S5:Modelul Use-Case
