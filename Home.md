@@ -317,9 +317,9 @@ S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama P
 
 # 56.Socaci Lavinia-Marinela 
 S2: 20.03 Introducere
-S3: Motivatie, Diagrama Pareto , Diagrama Fish-bon 
+S3: 24.04 Motivatie, Diagrama Pareto , Diagrama Fish-bon 
 S5: Metode de elicitatie a cerintelor Use-case
-S9 ,S10 Documentarea grafica a cerintelor
+
 
 # 57. Ardelean Marius
 20.03 S2:Sectiunea introducere 
