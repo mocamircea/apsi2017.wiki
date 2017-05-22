@@ -263,6 +263,8 @@ S5: 24.04  Modelul Use-Case
 06.03 S2 Sectiunea Introducere
 20.03 S3 Indentificarea şi descrierea problemei.
 24.04 S5 Use Case si alte diagrame
+15.05 S9-S10 documentarea grafică a cerinţelor
+22.05 S11 Arhitecturi de sistem –componente software, viziunea dinamică, realizarea sistemului
 
 # 45. Ciceu Camelia-Voichita
 20.03 Sectiunea introducere 
@@ -300,8 +302,7 @@ S5: 24.04  Modelul Use-Case
 03.04 S3 Identificarea si descriere problemei: Metodologia fatetelor, Diagrama Pareto si Fishbone, Diagrama obiectivelor
 08.05 S5 Metode de elicitatie a cerintelor
 
-# 53. Pop Ariana-Claudia
-15.05 S9-S10 documentarea grafică a cerinţelor
+
 
 # 54. Rusu Anda-Teodora
 S2:      06.03 Sectiunea introducere
