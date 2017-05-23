@@ -161,8 +161,9 @@
 24.04 S5: Modelul Use-Case
 
 # 24. Puscas Cristina Lorena
-06.03 Sectiunea introducere
-27.03 Identificarea și descrierea problemei, Diagrama Fishbone
+06.03 S1:Sectiunea introducere
+27.03 S2:Identificarea și descrierea problemei, Diagrama Fishbone
+22.05 S5:Modelul Use-Case
 
 # 25. Jurec Bianca Raluca
 06.03 S2 Sectiunea introducere
