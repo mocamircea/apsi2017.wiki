@@ -243,6 +243,7 @@ S5: 24.04  Modelul Use-Case
 20.03 Sectiunea introducere
 27.03 Diagrama Fishbone, Diagrama Pareto
 10.04 Modelul USE-CASE
+22.05 Documentarea grafica a cerintelor (DFD)
 
 # 40. Mărcuș Sergiu-Ioan
 06.03 S2 -Sectiunea introducere
