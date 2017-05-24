@@ -77,7 +77,9 @@
 # 11. Chetan Amalia- Ioana
 
 20.03 Sectiunea Introducere
-
+24.04 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor 
+24.04 Surse de cerinte, Elicitatia cerintelor(USE-CASE, Diagrame de utilizare)
+22.05 Documentarea grafică(DFD) si textla a cerinţelor
 ---
 
 # 12. Pich Evelin Astrid 
@@ -230,9 +232,6 @@ S5: 24.04  Modelul Use-Case
 15.05 S9,S10 - Model de dezvoltare,Proiectarea logica
 22.05 S11,S12 - Arhitectura sistemului
 
-# 37. Chetan Amalia
-24.04 Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor 
-24.04 Surse de cerinte, Elicitatia cerintelor(USE-CASE, Diagrame de utilizare)
 
 # 38. Ile Dan-Florian
 13.03 S2: Sectiunea introducere
