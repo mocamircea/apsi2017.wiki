@@ -152,7 +152,7 @@ S9-S10 Documentarea cerintelor
 
 # 21.Capusan Tania Anda
 06.03 Sectiunea Introducere
-03.04 S3 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
+03.04 S3 Motivatie,Identificarea si descrierea problemei, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
 24.04 S5 Modelul Use-Case
 
 # 22. Bilboreanu Andreea-Elena
