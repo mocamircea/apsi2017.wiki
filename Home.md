@@ -263,10 +263,10 @@ S5: 24.04  Modelul Use-Case
 24.04 Modelul USE-CASE
 
 # 42. Pop Adrian IE 3
-07.05 Sectiunea Introducere
-07.05 Diagrama Fishbone, Diagrama Pareto
-07.05 Modelul Use-case
-07.05 Metodologia Fatetelor
+06.03 S2 Sectiunea Introducere
+20.03 S3 Identificarea si descrierea problemei( Diagrama Fishbone, Diagrama Pareto si cea a obiectivelor)
+24.04 S5 Metode de elicitatie a cerintelor. Modelul USE-CASE
+22.05 S9 - S10 Documentarea grafică a cerinţelor, documentarea textuală a cerinţelor
 
 # 43. Desmirean Rares-Catalin
 08.05 S2: Sectiunea Introducere
