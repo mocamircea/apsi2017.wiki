@@ -317,6 +317,8 @@ S5: 24.04  Modelul Use-Case
 # 54. Rusu Anda-Teodora
 S2:      06.03 Sectiunea introducere
 S3:      27.03 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto 
+S5:      8.04  Metode de elicitatie a cerintelor
+S9-S10   22.04 documentarea grafică a cerinţelor
 
 # 55. Călugăr Georgiana
   06.03 S2:Sectiunea introducere 
