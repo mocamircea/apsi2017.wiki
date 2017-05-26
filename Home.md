@@ -353,3 +353,8 @@ S5: Metode de elicitatie a cerintelor Use-case
 
 # 61. Muresan Marina-Maria
 22.05 Metode de extragere a cerintelor: diagrama Use-case
+
+# 62. Popsor Bogdan-Daniel
+6.03 S2:Sectiunea introducere
+13.03-S3:Identificarea si descriere problemei: Metodologia fatetelor, Diagrama Pareto si Fishbone, Diagrama obiectivelor
+22.05 S5:Metode de elicitatie a cerintelor: Modelul Use-case
