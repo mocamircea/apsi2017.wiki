@@ -183,6 +183,7 @@ S9-S10 Documentarea cerintelor
 27.03 S3 Motivatie, Diagrama Fishbone, Diagrama obiectivelor si Diagrama Pareto
 24.04 S5 Modelul Use-Case
 15.05 S9-S10 Documentarea Cerintelor
+22.05 S12 Arhitectura sistemului
 
 # 27. Sandor Ana-Emanuela
 06.03 S2 -Sectiunea introducere 
