@@ -7,7 +7,7 @@
 22.05 Arhitectura sistemului
 ---
 
-# 2. Stancu Anca
+# 2. Stancu Ancas
 
 06.03 sectiunea introducere
 13.03 Identificarea si descrierea problemei
@@ -187,7 +187,7 @@ S9-S10 Documentarea cerintelor
 06.03 S2 -Sectiunea introducere 
 10.04 S3 -Diagrama Fishbone, Diagrama Pareto, Descompunerea obiectivelor
 10.04 S5 -Modelul USE-CASE 
-15.05 S9,S10 - Documentarea grafică a cerinţelor, documentarea textuală a cerinţelor
+22.04 S9,S10 - Documentarea grafică a cerinţelor, documentarea textuală a cerinţelor
 
 # 28 Chiscu Ilinca-Ioana
 S2: 20.03 Sectiunea introducere
