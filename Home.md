@@ -371,3 +371,8 @@ S5: Metode de elicitatie a cerintelor Use-case
 
 # 63. Ion Ana-Maria
 13.03 Sectiunea Introducere, Identificarea și descrierea problemei, Diagrama Fishbone
+
+# 64. Luha Marius-Andrei 
+03.04 S2:Sectiunea introducere
+24.04 S3:Identificarea si descrierea problemei: Diagrama Fishbone, Diagrama Pareto
+22.05 S5:Metode de elicitatie a cerintelor: Modelul Use-case
