@@ -272,6 +272,7 @@ S5: 24.04  Modelul Use-Case
 08.05 S2: Sectiunea Introducere
 08.05 S3: Identificarea și descrierea problemei, Motivație, Diagrama Fishbone, Diagrama Pareto
 22.05 S5: Use-Case
+22.05 S9,S10 - Model de dezvoltare, Proiectarea logica
 
 # 44. Pop Ariana-Claudia
 06.03 S2 Sectiunea Introducere
