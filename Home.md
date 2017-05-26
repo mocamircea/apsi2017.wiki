@@ -342,6 +342,7 @@ S5: Metode de elicitatie a cerintelor Use-case
 20.03 S2:Sectiunea introducere 
 10.04 S3:Identificarea si descrierea problemei, diagrama Fish-bone, diagrama Pareto, diagrama obiectivelor 
 08.05 S5:Modelul Use-Case
+15.05 S9-S10 Documentarea ceritelor
 
 # 58. Al Tajar Nazih
 13.03 S2:Sectiunea introducere
