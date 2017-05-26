@@ -215,6 +215,8 @@ S5: 24.04  Modelul Use-Case
 
 # 33. Gui Samuel
 08.03 S2 Sectiunea Introducere.
+26.04 S3 Identificarea și descrierea problemei, Motivație, Diagrama Fishbone, Diagrama Pareto, Diagrama Obiectivelor
+8.05  S5 Metode de elicitație, Modelul Use-Case, Metoda interviului
 
 
 
