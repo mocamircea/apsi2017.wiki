@@ -351,7 +351,7 @@ S5: Metode de elicitatie a cerintelor Use-case
 13.03 S2:Sectiunea introducere
 03.04 S3:Identificarea si descriere problemei: Metodologia fatetelor, Diagrama Pareto si Fishbone, Diagrama obiectivelor
 24.04 S5:Metode de elicitatie a cerintelor: Modelul Use-case
-
+22.05 S9,S10 : Model de dezvoltare, Proiectarea logica
 
 # 59. Dialog Adrian
 24.03 Diagrama Fishbone
