@@ -130,7 +130,7 @@ S9-S10 Documentarea cerintelor
 06.03 S2 Sectiunea Introducere.
 20.03 S3 Identificarea şi descrierea problemei. Metodologia fatetelor. Diagrama Fishbone, Diagrama Pareto si Diagrama Obiectivelor.
 08.05 S5 Metode de elicitatie a cerintelor: Modelul Use-case.
-22.04 S9-S10 - Documentarea grafică a cerinţelor, documentarea textuală a cerinţelor.
+22.05 S9-S10 - Documentarea grafică a cerinţelor, documentarea textuală a cerinţelor.
 
 # 17. Rodinciuc Emilia-Mariana
 
