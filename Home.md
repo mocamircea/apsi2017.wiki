@@ -230,7 +230,7 @@ S5: 24.04  Modelul Use-Case
 # 35. Costea Maria-Ioana
 03.04 Sectiunea introducere, Identificarea și descrierea problemei
 10.04 Modelul USE-CASE
-08.05 Motivatia, Elicitatia cerintelor (Diagrame de utilizare)
+08.05 Motivatia, Elicitatia cerintelor, Diagrame de secventa
 
 # 36. Buzilă Raul Eugen
 06.03 Sectiunea introducere
